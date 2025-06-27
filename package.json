@@ -1,9 +1,14 @@
 {
   "devDependencies": {
+    "sass": "^1.89.2",
     "vite": "^7.0.0"
   },
   "dependencies": {
     "gsap": "^3.13.0",
     "lenis": "^1.3.4"
+  },
+  "scripts": {
+    "dev": "vite",
+    "compile": "sass ./utils/scss:./utils/css"
   }
 }

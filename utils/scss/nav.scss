@@ -1,0 +1,61 @@
+@use 'variable' as *;
+
+.toggleNav {
+    position: fixed;
+    top: 50;
+    left: 50;
+    display: none;
+    padding: calc($nonres_spacing_small/2);
+    background-color: $standard_cyan;
+    width: calc($nonres_height_small/2);
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 11;
+
+    @media (max-width: 1200px) {
+        display: flex;
+    }
+}
+
+.Navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: $nonres_width_medium;
+    aspect-ratio: 2/3;
+    z-index: 10;
+
+    @media (max-width: 1200px) {
+        display: none;
+    }
+
+    > img {
+        height: calc($nonres_height_small*1.5);
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        mix-blend-mode: darken;
+    }
+
+    > div {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: flex-start;
+        height: 70%;
+
+        > a {
+            text-decoration: none;
+            color: white;
+            padding: calc($nonres_spacing_small/2) $nonres_spacing_small;
+            border-radius: $nonres_border_radius_medium;
+            background-color: $standard_cyan;
+        }
+    }
+}
+
+

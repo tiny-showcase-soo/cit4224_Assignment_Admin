@@ -1,0 +1,71 @@
+@use 'variable' as *;
+
+.Register {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    font-size: $nonres_font_size_small;
+
+    > form {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        background: linear-gradient(135deg, $standard_cyan, $standard_purple);
+        border-radius: $nonres_border_radius_small;
+        width: $nonres_width_medium;
+        aspect-ratio: 2/3;
+
+        > img {
+            height: calc($nonres_height_small*1.5);
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            mix-blend-mode: darken;
+        }
+
+        > div {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+            width: 80%;
+            height: 70%;
+
+            > div {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-evenly;
+                align-items: flex-start;
+                width: 100%;
+
+                > input {
+                    width: 100%;
+                    height: calc($nonres_height_small/2);
+                    border-radius: $nonres_border_radius_small;
+                }
+            }
+        }
+
+        > button {
+            padding: calc($nonres_spacing_small/2) $nonres_spacing_small;
+            border-radius: $nonres_border_radius_small;
+            background-color: $standard_green;
+            cursor: pointer;
+        }
+    }
+
+    > div {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        > a {
+            color: $standard_black;
+        }
+    }
+}
+

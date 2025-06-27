@@ -1,7 +1,7 @@
 .toggleNav {
   position: fixed;
-  top: 50;
-  left: 50;
+  top: 0;
+  left: 0;
   display: none;
   padding: 10px;
   background-color: #00D2BD;
@@ -25,7 +25,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  width: 400px;
+  width: 300px;
   aspect-ratio: 2/3;
   z-index: 10;
 }

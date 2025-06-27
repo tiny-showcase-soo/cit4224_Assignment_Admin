@@ -1,0 +1,155 @@
+@use 'variable' as *;
+
+.main {
+    position: relative;
+    top: $nonres_height_small;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: $res_width_large;
+
+    @media (min-width: 600px) and (max-width: 1200px) {
+        width: calc($res_width_large + calc($res_width_large/10));
+    }
+
+    @media (max-width: 600px) {
+        width: calc($res_width_large + calc($res_width_large/10)*2);
+    }
+
+    h1, h2, h3 {
+        font-size: $nonres_font_size_medium;
+    }
+
+    p {
+        font-size: $nonres_font_size_small;
+    }
+
+    > .Sales {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: flex-start;
+        width: 100%;
+
+        > img {
+            width: 100%;
+            aspect-ratio: 3/2;
+            object-fit: contain;
+        }
+    }
+
+    > .Order {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        width: 100%;
+
+        > h2 {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            width: 100%;
+            height: $nonres_height_small;
+        }
+
+        > div {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: $nonres_border_radius_medium;
+            background: linear-gradient(135deg, $standard_cyan, $standard_purple);
+            width: $nonres_width_medium;
+
+            @media (max-width: 1200px) {
+                margin: $nonres_spacing_small;
+            }
+
+            > div {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background-color: white;
+                border-radius: $nonres_border_radius_small;
+                width: 90%;
+                margin: $nonres_spacing_small 0;
+                padding: calc($nonres_spacing_small/2);
+            }
+        }
+    }
+
+    > .Comment {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        width: 100%;
+        margin: calc($nonres_height_small + $nonres_spacing_small) 0;
+
+        > h3 {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            width: 100%;
+            height: $nonres_height_small;
+        }
+
+        > div {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(255, 99, 99, 1), rgba(255, 99, 99, 0));
+            border: 1px solid $standard_red;
+            border-radius: 0 $nonres_border_radius_medium 0 $nonres_border_radius_medium;
+            width: 100%;
+
+            > div {
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-start;
+                align-items: flex-start;
+                width: 100%;
+                height: 100%;
+                padding: $nonres_spacing_small;
+
+                > div {
+                    margin: calc($nonres_spacing_small/2) 0;
+                }
+
+                > div:nth-of-type(1) {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    > img {
+                        width: $nonres_height_small;
+                        aspect-ratio: 1/1;
+                        object-fit: cover;
+                        border-radius: 50%;
+                        margin-right: $nonres_spacing_small;
+                    }
+                }
+
+                > div:nth-of-type(2),
+                > div:nth-of-type(3) {
+                    
+                    > p:nth-of-type(1) {
+                        background: linear-gradient(90deg, $standard_cyan, $standard_purple);
+                        width: max-content;
+                        padding: calc($nonres_spacing_small/2) $nonres_spacing_small;
+                        border-radius: $nonres_border_radius_medium;
+                    }
+
+                    > p:nth-of-type(2) {
+                        margin-left: calc($nonres_spacing_small*2);
+                    }
+                }
+            }
+        }
+    }
+}
+
+

@@ -1,3 +1,137 @@
-
+.main {
+  position: relative;
+  top: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 70vw;
+}
+@media (min-width: 600px) and (max-width: 1200px) {
+  .main {
+    width: 77vw;
+  }
+}
+@media (max-width: 600px) {
+  .main {
+    width: 84vw;
+  }
+}
+.main h1, .main h2, .main h3 {
+  font-size: 23px;
+}
+.main p {
+  font-size: 17px;
+}
+.main > .Sales {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  width: 100%;
+}
+.main > .Sales > img {
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: contain;
+}
+.main > .Order {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+}
+.main > .Order > h2 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  height: 70px;
+}
+.main > .Order > div {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #00D2BD, #D000C9);
+  width: 400px;
+}
+@media (max-width: 1200px) {
+  .main > .Order > div {
+    margin: 20px;
+  }
+}
+.main > .Order > div > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  border-radius: 10px;
+  width: 90%;
+  margin: 20px 0;
+  padding: 10px;
+}
+.main > .Comment {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  margin: 90px 0;
+}
+.main > .Comment > h3 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  height: 70px;
+}
+.main > .Comment > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, rgb(255, 99, 99), rgba(255, 99, 99, 0));
+  border: 1px solid #FF6363;
+  border-radius: 0 20px 0 20px;
+  width: 100%;
+}
+.main > .Comment > div > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+.main > .Comment > div > div > div {
+  margin: 10px 0;
+}
+.main > .Comment > div > div > div:nth-of-type(1) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main > .Comment > div > div > div:nth-of-type(1) > img {
+  width: 70px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+.main > .Comment > div > div > div:nth-of-type(2) > p:nth-of-type(1),
+.main > .Comment > div > div > div:nth-of-type(3) > p:nth-of-type(1) {
+  background: linear-gradient(90deg, #00D2BD, #D000C9);
+  width: max-content;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+.main > .Comment > div > div > div:nth-of-type(2) > p:nth-of-type(2),
+.main > .Comment > div > div > div:nth-of-type(3) > p:nth-of-type(2) {
+  margin-left: 40px;
+}
 
 /*# sourceMappingURL=index.css.map */

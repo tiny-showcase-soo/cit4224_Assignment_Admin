@@ -1,3 +1,215 @@
+.member-container {
+  padding: 120px 40px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.member-container .header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.member-container .header-section h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+.member-container .header-section .search-container {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.member-container .header-section .search-container #searchInput {
+  padding: 12px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 25px;
+  width: 300px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+.member-container .header-section .search-container #searchInput:focus {
+  border-color: #00d4aa;
+}
+.member-container .header-section .search-container #searchInput::placeholder {
+  color: #999;
+}
+.member-container .header-section .search-container .add-btn {
+  background: linear-gradient(135deg, #00d4aa, #00b894);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.member-container .header-section .search-container .add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 212, 170, 0.3);
+}
+.member-container .member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+}
+.member-container .member-grid .member-card {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 20px;
+  padding: 25px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.member-container .member-grid .member-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+.member-container .member-grid .member-card.premium {
+  background: linear-gradient(135deg, #ffd700, #ff8c00);
+}
+.member-container .member-grid .member-card.vip {
+  background: linear-gradient(135deg, #9b59b6, #e74c3c);
+}
+.member-container .member-grid .member-card .member-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.member-container .member-grid .member-card .member-info .member-avatar {
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+  backdrop-filter: blur(10px);
+}
+.member-container .member-grid .member-card .member-info .member-details {
+  flex: 1;
+}
+.member-container .member-grid .member-card .member-info .member-details .member-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 0 5px 0;
+}
+.member-container .member-grid .member-card .member-info .member-details .member-type {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin: 0 0 5px 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.member-container .member-grid .member-card .member-info .member-details .member-since {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin: 0 0 10px 0;
+}
+.member-container .member-grid .member-card .member-info .member-details .member-points {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.member-container .member-grid .member-card .member-info .member-details .member-points .points-number {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+.member-container .member-grid .member-card .member-info .member-details .member-points .points-icon {
+  color: #ffd700;
+  font-size: 1.2rem;
+}
+.member-container .member-grid .member-card .member-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.member-container .member-grid .member-card .member-stats .stat-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+.member-container .member-grid .member-card .member-stats .stat-item .stat-number {
+  font-size: 1.3rem;
+  font-weight: bold;
+  display: block;
+}
+.member-container .member-grid .member-card .member-stats .stat-item .stat-label {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.member-container .member-grid .member-card .member-actions {
+  display: flex;
+  gap: 10px;
+}
+.member-container .member-grid .member-card .member-actions .action-btn {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.member-container .member-grid .member-card .member-actions .action-btn.details-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+.member-container .member-grid .member-card .member-actions .action-btn.details-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+.member-container .member-grid .member-card .member-actions .action-btn.delete-btn {
+  background: #ff6b6b;
+  color: white;
+}
+.member-container .member-grid .member-card .member-actions .action-btn.delete-btn:hover {
+  background: #ff5252;
+  transform: scale(1.05);
+}
 
+@media (max-width: 768px) {
+  .member-container {
+    padding: 100px 20px 20px;
+  }
+  .member-container .header-section {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  .member-container .header-section h1 {
+    font-size: 2rem;
+  }
+  .member-container .header-section .search-container #searchInput {
+    width: 250px;
+  }
+  .member-container .member-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .member-container .header-section .search-container {
+    flex-direction: column;
+  }
+  .member-container .header-section .search-container #searchInput {
+    width: 100%;
+  }
+  .member-container .member-grid .member-card .member-info {
+    flex-direction: column;
+    text-align: center;
+  }
+  .member-container .member-grid .member-card .member-stats {
+    grid-template-columns: 1fr;
+  }
+}
 
 /*# sourceMappingURL=member.css.map */

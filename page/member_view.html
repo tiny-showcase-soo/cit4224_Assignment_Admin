@@ -10,8 +10,157 @@
     <link rel="stylesheet" href="/utils/css/member_view.css"/>
 </head>
 <body>
-    
-
+    <main class="member-view-container">
+        <div class="back-button-container">
+            <a href="/page/member.html" class="back-btn">
+                <span class="back-arrow">←</span>
+                Back to Members
+            </a>
+        </div>
+        
+        <div class="member-detail-card">
+            <div class="member-header">
+                <div class="member-photo">
+                    <img src="/utils/img/customer.png" alt="Member Photo">
+                </div>
+                <div class="member-basic-info">
+                    <h1 class="member-name">John Smith</h1>
+                    <p class="member-type">VIP Member</p>
+                    <div class="member-points">
+                        <span class="points-number">2,850</span>
+                        <span class="star">★</span>
+                        <span class="points-label">points</span>
+                    </div>
+                </div>
+                <div class="member-actions">
+                    <button class="action-btn edit-btn">EDIT</button>
+                    <button class="action-btn delete-btn">DELETE</button>
+                </div>
+            </div>
+            
+            <div class="member-details-content">
+                <div class="detail-section">
+                    <h3>Personal Information</h3>
+                    <table class="detail-table">
+                        <tr>
+                            <td class="label">Member ID:</td>
+                            <td class="value">MEM-001</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Full Name:</td>
+                            <td class="value">John Smith</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Email:</td>
+                            <td class="value">john.smith@email.com</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Phone:</td>
+                            <td class="value">+60 12-345-6789</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Date of Birth:</td>
+                            <td class="value">March 15, 1985</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Address:</td>
+                            <td class="value">456 Jalan Sultan Ismail, Kuala Lumpur</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="detail-section">
+                    <h3>Membership Details</h3>
+                    <table class="detail-table">
+                        <tr>
+                            <td class="label">Membership Type:</td>
+                            <td class="value membership-highlight">VIP Member</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Member Since:</td>
+                            <td class="value">January 15, 2022</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Membership Duration:</td>
+                            <td class="value">3 years, 5 months</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Status:</td>
+                            <td class="value"><span class="status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td class="label">Renewal Date:</td>
+                            <td class="value">January 15, 2026</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Referral Code:</td>
+                            <td class="value">JOHN2022</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="detail-section">
+                    <h3>Points & Rewards</h3>
+                    <table class="detail-table">
+                        <tr>
+                            <td class="label">Current Points:</td>
+                            <td class="value points-highlight">2,850 ★</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Lifetime Points:</td>
+                            <td class="value">8,420 ★</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Points Redeemed:</td>
+                            <td class="value">5,570 ★</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Next Reward:</td>
+                            <td class="value">Free Drink (150 points away)</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Tier Benefits:</td>
+                            <td class="value">20% Discount, Free Birthday Drink</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Vouchers Available:</td>
+                            <td class="value">3 active vouchers</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="detail-section">
+                    <h3>Purchase History & Preferences</h3>
+                    <table class="detail-table">
+                        <tr>
+                            <td class="label">Total Orders:</td>
+                            <td class="value">127 orders</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Total Spent:</td>
+                            <td class="value spending-highlight">RM 3,240</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Average Order:</td>
+                            <td class="value">RM 25.50</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Last Order:</td>
+                            <td class="value">June 20, 2025</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Favorite Drink:</td>
+                            <td class="value">Iced Matcha Latte</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Preferred Location:</td>
+                            <td class="value">KLCC Branch</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
 
     <!--SCRIPTS-->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>

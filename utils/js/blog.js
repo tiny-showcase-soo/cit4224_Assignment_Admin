@@ -1,4 +1,3 @@
-import Lenis from 'lenis'
 
 // smooth scroll
 const lenis = new Lenis({

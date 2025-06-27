@@ -1,28 +1,30 @@
-import LOGO from '/utils/img/logo.png'
-import gsap from 'gsap'
+// Logo path for direct file opening - adjust based on current location
+const isInPageFolder = window.location.pathname.includes('/page/');
+const LOGO = isInPageFolder ? '../utils/img/logo.png' : 'utils/img/logo.png';
+const arrowPath = isInPageFolder ? '../utils/svg/arrow.svg' : 'utils/svg/arrow.svg';
 
 let pathName = window.location.pathname
 
 let links = [
   {
     name: 'PRODUCT',
-    link: '/page/product.html'
+    link: isInPageFolder ? 'product.html' : 'page/product.html'
   },
   {
     name: 'MEMBER',
-    link: '/page/member.html'
+    link: isInPageFolder ? 'member.html' : 'page/member.html'
   },
   {
     name: 'BLOG',
-    link: '/page/blog.html'
+    link: isInPageFolder ? 'blog.html' : 'page/blog.html'
   },
   {
     name: 'LOGIN',
-    link: '/page/login.html'
+    link: isInPageFolder ? 'login.html' : 'page/login.html'
   },
   {
     name: 'STAFF',
-    link: '/page/staff.html'
+    link: isInPageFolder ? 'staff.html' : 'page/staff.html'
   }
 ]
 
@@ -35,9 +37,9 @@ for (let i = 0; i < links.length; i++) {
 }
 
 $("body").prepend(`
-  <img class="toggleNav" src="/utils/svg/arrow.svg" alt="toggleNav"/>
+  <img class="toggleNav" src="${arrowPath}" alt="toggleNav"/>
   <nav class="Navbar">
-      <img src=${LOGO} alt="logo"/>
+      <img src="${LOGO}" alt="logo"/>
       <div>
         ${
             filtered_links.map(link => (
@@ -49,7 +51,7 @@ $("body").prepend(`
 `)
 
 $('.Navbar > img').on('click', ()=>{
-  window.location.href = "/index.html"
+  window.location.href = isInPageFolder ? "../index.html" : "index.html"
 })
 
 let toggle = false

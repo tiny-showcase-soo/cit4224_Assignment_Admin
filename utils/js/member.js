@@ -1,4 +1,3 @@
-import Lenis from 'lenis'
 
 // smooth scroll
 const lenis = new Lenis({
@@ -186,7 +185,7 @@ function searchMembers(searchTerm) {
 // View member details
 window.viewDetails = function(memberId) {
     // Redirect to member view page
-    window.location.href = '/page/member_view.html';
+    window.location.href = 'member_view.html';
 }
 
 // Add new member

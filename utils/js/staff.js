@@ -1,4 +1,3 @@
-import Lenis from 'lenis'
 
 // smooth scroll
 const lenis = new Lenis({
@@ -142,7 +141,7 @@ function searchEmployees(searchTerm) {
 // View employee details
 window.viewDetails = function(employeeId) {
     // Redirect to staff view page
-    window.location.href = '/page/staff_view.html';
+    window.location.href = 'staff_view.html';
 }
 
 // Add new employee

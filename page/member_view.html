@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>View Member | CupPaTea</title>
 
-    <link rel="stylesheet" href="/utils/css/default.css"/>
-    <link rel="stylesheet" href="/utils/css/nav.css"/>
-    <link rel="stylesheet" href="/utils/css/member_view.css"/>
+    <link rel="stylesheet" href="../utils/css/default.css"/>
+    <link rel="stylesheet" href="../utils/css/nav.css"/>
+    <link rel="stylesheet" href="../utils/css/member_view.css"/>
 </head>
 <body>
     <main class="member-view-container">
         <div class="back-button-container">
-            <a href="/page/member.html" class="back-btn">
+            <a href="member.html" class="back-btn">
                 <span class="back-arrow">←</span>
                 Back to Members
             </a>
@@ -21,7 +21,7 @@
         <div class="member-detail-card">
             <div class="member-header">
                 <div class="member-photo">
-                    <img src="/utils/img/customer.png" alt="Member Photo">
+                    <img src="../utils/img/customer.png" alt="Member Photo">
                 </div>
                 <div class="member-basic-info">
                     <h1 class="member-name">John Smith</h1>
@@ -163,9 +163,10 @@
     </main>
 
     <!--SCRIPTS-->
+    <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script> 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="/utils/js/nav.js" type="module"></script>
-    <script src="/utils/js/member_view.js" type="module"></script>
+    <script src="../utils/js/nav.js"></script>
+    <script src="../utils/js/member_view.js"></script>
 
 </body>
 </html>

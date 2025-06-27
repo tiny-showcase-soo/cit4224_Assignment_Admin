@@ -1,4 +1,3 @@
-import Lenis from 'lenis'
 
 // smooth scroll
 const lenis = new Lenis({
@@ -13,15 +12,15 @@ requestAnimationFrame(raf)
 
 // Product data
 const products = [
-    { id: 0, image: '/utils/image/cup.png', title: 'Buy 1 Free 1 Earl Grey', price: 8, category: 'Special Offers' },
-    { id: 1, image: '/utils/image/cup.png', title: '50% Off Jasmine Tea', price: 7, category: 'Special Offers' },
-    { id: 2, image: '/utils/image/cup.png', title: 'Classic Milk Tea', price: 6, category: 'Drinks' },
-    { id: 3, image: '/utils/image/cup.png', title: 'Matcha Latte', price: 7, category: 'Drinks' },
-    { id: 4, image: '/utils/image/cup.png', title: 'Chocolate Cake Slice', price: 5, category: 'Cakes' },
-    { id: 5, image: '/utils/image/cup.png', title: 'Cheesecake', price: 6, category: 'Cakes' },
-    { id: 6, image: '/utils/image/cup.png', title: 'Afternoon Tea Set', price: 15, category: 'Sets' },
-    { id: 7, image: '/utils/image/cup.png', title: 'Family Tea Set', price: 25, category: 'Sets' },
-    { id: 8, image: '/utils/image/cup.png', title: 'Fruit Tea Set', price: 18, category: 'Sets' }
+    { id: 0, image: '../utils/image/cup.png', title: 'Buy 1 Free 1 Earl Grey', price: 8, category: 'Special Offers' },
+    { id: 1, image: '../utils/image/cup.png', title: '50% Off Jasmine Tea', price: 7, category: 'Special Offers' },
+    { id: 2, image: '../utils/image/cup.png', title: 'Classic Milk Tea', price: 6, category: 'Drinks' },
+    { id: 3, image: '../utils/image/cup.png', title: 'Matcha Latte', price: 7, category: 'Drinks' },
+    { id: 4, image: '../utils/image/cup.png', title: 'Chocolate Cake Slice', price: 5, category: 'Cakes' },
+    { id: 5, image: '../utils/image/cup.png', title: 'Cheesecake', price: 6, category: 'Cakes' },
+    { id: 6, image: '../utils/image/cup.png', title: 'Afternoon Tea Set', price: 15, category: 'Sets' },
+    { id: 7, image: '../utils/image/cup.png', title: 'Family Tea Set', price: 25, category: 'Sets' },
+    { id: 8, image: '../utils/image/cup.png', title: 'Fruit Tea Set', price: 18, category: 'Sets' }
 ];
 
 let filteredProducts = [...products];

@@ -10,8 +10,19 @@
     <link rel="stylesheet" href="/utils/css/staff.css"/>
 </head>
 <body>
-    
-
+    <main class="staff-container">
+        <div class="header-section">
+            <h1>Staff Management</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search employees...">
+                <button id="addBtn" class="add-btn">ADD</button>
+            </div>
+        </div>
+        
+        <div class="staff-grid" id="staffGrid">
+            <!-- Employee cards will be dynamically generated -->
+        </div>
+    </main>
 
     <!--SCRIPTS-->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>

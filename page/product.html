@@ -10,8 +10,30 @@
     <link rel="stylesheet" href="/utils/css/product.css"/>
 </head>
 <body>
-    
-
+    <main class="product-container">
+        <div class="header-section">
+            <h1>Product Management</h1>
+            <div class="controls-container">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search products...">
+                </div>
+                <div class="filter-container">
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="Special Offers">Special Offers</option>
+                        <option value="Drinks">Drinks</option>
+                        <option value="Cakes">Cakes</option>
+                        <option value="Sets">Sets</option>
+                    </select>
+                </div>
+                <button id="addBtn" class="add-btn">ADD PRODUCT</button>
+            </div>
+        </div>
+        
+        <div class="product-grid" id="productGrid">
+            <!-- Product cards will be dynamically generated -->
+        </div>
+    </main>
 
     <!--SCRIPTS-->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>

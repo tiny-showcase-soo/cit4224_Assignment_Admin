@@ -10,8 +10,156 @@
     <link rel="stylesheet" href="/utils/css/staff_view.css"/>
 </head>
 <body>
-    
-
+    <main class="staff-view-container">
+        <div class="back-button-container">
+            <a href="/page/staff.html" class="back-btn">
+                <span class="back-arrow">←</span>
+                Back to Staff
+            </a>
+        </div>
+        
+        <div class="employee-detail-card">
+            <div class="employee-header">
+                <div class="employee-photo">
+                    <img src="/utils/img/employee.png" alt="Employee Photo">
+                </div>
+                <div class="employee-basic-info">
+                    <h1 class="employee-name">Alex Johnson</h1>
+                    <p class="employee-position">Head Chef</p>
+                    <div class="employee-rating">
+                        <span class="rating-number">4.9</span>
+                        <span class="star">★</span>
+                    </div>
+                </div>
+                <div class="employee-actions">
+                    <button class="action-btn edit-btn">EDIT</button>
+                    <button class="action-btn delete-btn">DELETE</button>
+                </div>
+            </div>
+            
+            <div class="employee-details-content">
+                <div class="detail-section">
+                    <h3>Personal Information</h3>
+                    <table class="detail-table">
+                        <tr>
+                            <td class="label">Employee ID:</td>
+                            <td class="value">EMP-001</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Full Name:</td>
+                            <td class="value">Alex Johnson</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Email:</td>
+                            <td class="value">alex.johnson@cuppatea.com</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Phone:</td>
+                            <td class="value">+60 12-345-6789</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Date of Birth:</td>
+                            <td class="value">March 15, 1990</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Address:</td>
+                            <td class="value">123 Jalan Bukit Bintang, Kuala Lumpur</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="detail-section">
+                    <h3>Employment Details</h3>
+                    <table class="detail-table">
+                        <tr>
+                            <td class="label">Position:</td>
+                            <td class="value">Head Chef</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Department:</td>
+                            <td class="value">Kitchen</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Hire Date:</td>
+                            <td class="value">January 15, 2022</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Employment Type:</td>
+                            <td class="value">Full-time</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Manager:</td>
+                            <td class="value">Sarah Johnson</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Years of Service:</td>
+                            <td class="value">3 years</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="detail-section">
+                    <h3>Compensation & Performance</h3>
+                    <table class="detail-table">
+                        <tr>
+                            <td class="label">Monthly Salary:</td>
+                            <td class="value salary-highlight">RM 2,100</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Performance Rating:</td>
+                            <td class="value">4.9/5.0</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Last Review:</td>
+                            <td class="value">December 2024</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Next Review:</td>
+                            <td class="value">June 2025</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Bonus Eligible:</td>
+                            <td class="value">Yes</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Benefits Package:</td>
+                            <td class="value">Health, Dental, Vision</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="detail-section">
+                    <h3>Work Schedule & Status</h3>
+                    <table class="detail-table">
+                        <tr>
+                            <td class="label">Shift:</td>
+                            <td class="value">Morning Shift</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Working Hours:</td>
+                            <td class="value">6:00 AM - 2:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Days Off:</td>
+                            <td class="value">Sunday, Monday</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Status:</td>
+                            <td class="value"><span class="status-active">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td class="label">Leave Balance:</td>
+                            <td class="value">12 days</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Emergency Contact:</td>
+                            <td class="value">Maria Johnson (+60 12-987-6543)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
 
     <!--SCRIPTS-->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
